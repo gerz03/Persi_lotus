@@ -1,0 +1,20 @@
+[
+  {
+    "date": "01 Des 2026",
+    "name": "Butter Anchor Unsalted",
+    "short": "Butter Anchor",
+    "qty": 1,
+    "reason": "Kemasan rusak",
+    "status": "Menunggu",
+    "by": "Amelia"
+  },
+  {
+    "date": "28 Nov 2026",
+    "name": "Keju Cheddar Prochiz",
+    "short": "Keju Cheddar Prochiz",
+    "qty": 2,
+    "reason": "Produk mendekati kedaluwarsa",
+    "status": "Selesai",
+    "by": "Amelia"
+  }
+]

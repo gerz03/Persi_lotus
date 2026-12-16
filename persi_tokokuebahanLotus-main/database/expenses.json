@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-02",
+    "title": "Pembelian kantong plastik",
+    "note": "Keperluan kasir",
+    "category": "Perlengkapan",
+    "by": "Dinda · Kasir",
+    "amount": 85000,
+    "status": "Menunggu"
+  },
+  {
+    "id": 2,
+    "date": "2026-12-01",
+    "title": "Galon air minum",
+    "note": "Untuk karyawan",
+    "category": "Operasional",
+    "by": "Amelia · Pemilik",
+    "amount": 45000,
+    "status": "Disetujui"
+  },
+  {
+    "id": 3,
+    "date": "2026-12-01",
+    "title": "Biaya parkir & bongkar",
+    "note": "Pengiriman bahan baku",
+    "category": "Logistik",
+    "by": "Dinda · Kasir",
+    "amount": 30000,
+    "status": "Menunggu"
+  }
+]

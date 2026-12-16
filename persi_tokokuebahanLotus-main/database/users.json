@@ -1,0 +1,16 @@
+[
+  {
+    "username": "owner",
+    "password": "lotus123",
+    "role": "owner",
+    "name": "Amelia Lestari",
+    "initials": "AL"
+  },
+  {
+    "username": "cashier",
+    "password": "lotus123",
+    "role": "cashier",
+    "name": "Dinda Putri",
+    "initials": "DP"
+  }
+]

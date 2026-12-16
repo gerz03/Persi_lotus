@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Tepung Terigu Segitiga Biru",
+    "category": "Bahan kue · 1 kg",
+    "buy": 11200,
+    "price": 14500,
+    "stock": 7,
+    "min": 10,
+    "expiry": "18 Des 2026",
+    "status": "Aktif",
+    "icon": "🌾"
+  },
+  {
+    "name": "Cokelat Compound Colatta",
+    "category": "Cokelat · 1 kg",
+    "buy": 54800,
+    "price": 65000,
+    "stock": 23,
+    "min": 8,
+    "expiry": "22 Mar 2027",
+    "status": "Aktif",
+    "icon": "🍫"
+  },
+  {
+    "name": "Butter Anchor Unsalted",
+    "category": "Dairy · 227 gr",
+    "buy": 38400,
+    "price": 46500,
+    "stock": 5,
+    "min": 6,
+    "expiry": "12 Des 2026",
+    "status": "Aktif",
+    "icon": "🧈"
+  },
+  {
+    "name": "Vanili Bubuk Koepoe",
+    "category": "Bumbu ·  vanili 20 gr",
+    "buy": 4200,
+    "price": 6000,
+    "stock": 42,
+    "min": 12,
+    "expiry": "30 Nov 2027",
+    "status": "Aktif",
+    "icon": "🌼"
+  },
+  {
+    "name": "Sprinkle Rainbow",
+    "category": "Dekorasi · 100 gr",
+    "buy": 9800,
+    "price": 13500,
+    "stock": 0,
+    "min": 5,
+    "expiry": "15 Jul 2027",
+    "status": "Nonaktif",
+    "icon": "🍬"
+  }
+]
